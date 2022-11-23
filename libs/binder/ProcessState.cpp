@@ -544,7 +544,7 @@ ProcessState::ProcessState(const char* driver)
         }
     }
 
-#ifdef __ANDROID__
+#ifdef BINDER_WITH_KERNEL_IPC
     LOG_ALWAYS_FATAL_IF(!opened.ok(), "Binder driver '%s' could not be opened. Terminating: %s",
                         driver, opened.error().message().c_str());
 #endif
