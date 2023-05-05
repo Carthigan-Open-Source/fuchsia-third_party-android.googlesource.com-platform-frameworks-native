@@ -13,7 +13,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+#pragma once
 
-parcelable SingleDataParcelable{
-   int data;
-}
+#define PORT_GTEST(suite, port) \
+    int main(void) {            \
+        return 0;               \
+    }
