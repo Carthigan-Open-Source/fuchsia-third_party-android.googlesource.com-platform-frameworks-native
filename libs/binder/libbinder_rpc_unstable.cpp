@@ -23,7 +23,6 @@
 
 #ifndef __TRUSTY__
 #include <cutils/sockets.h>
-#else
 #include "vm_sockets.h"
 #endif
 
