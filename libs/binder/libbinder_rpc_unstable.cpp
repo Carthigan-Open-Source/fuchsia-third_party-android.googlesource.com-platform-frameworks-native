@@ -24,7 +24,7 @@
 #ifndef __TRUSTY__
 #include <cutils/sockets.h>
 #include "vm_sockets.h"
-#endif
+#endif  // !__TRUSTY__
 
 using android::OK;
 using android::RpcServer;
